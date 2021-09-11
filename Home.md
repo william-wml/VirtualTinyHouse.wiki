@@ -2,6 +2,8 @@
 
 ![alt text](https://github.com/william-wml/VirtualTinyHouse/blob/master/Renders/2021.09.10TH_RenderA.png)
 
+![alt text](https://github.com/william-wml/VirtualTinyHouse/blob/master/Renders/2021.09.10TH_RenderB.png)
+
 
 
 
