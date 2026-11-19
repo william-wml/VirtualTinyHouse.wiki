@@ -1,0 +1,24 @@
+# VirtualTinyHouse Wiki — Local Development Files
+
+# Visual Studio workspace and cache files
+.vs/
+**/.vs/
+
+# Visual Studio Code local configuration
+.vscode/
+
+# Windows-generated files
+Thumbs.db
+Desktop.ini
+
+# macOS-generated files
+.DS_Store
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Temporary editor files
+*.tmp
+*.bak
+*~
